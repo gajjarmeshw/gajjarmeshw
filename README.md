@@ -28,7 +28,6 @@ I build backend services and run the infrastructure they live on: Python and Dja
 | [Django-Docker-EC2](https://github.com/gajjarmeshw/Django-Docker-EC2) | Django to-do app, containerised and deployed to EC2 |
 | [Expenses-Manager](https://github.com/gajjarmeshw/Expenses-Manager) | Django expense tracker with auth and a category dashboard |
 | [Healthy-Little-Ones](https://github.com/gajjarmeshw/Healthy-Little-Ones) | PHP/MySQL child-health portal with doctor Q&A, BMI and vaccine tools |
-| [Chandrayaan3](https://github.com/gajjarmeshw/Chandrayaan3) | 3D spacecraft-navigation simulator in Python, with unit tests |
 
 </details>
 
